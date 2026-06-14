@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.2);
+            width:400px;
+            text-align:center;
+        }
+
+        h2{
+            color:green;
+        }
+
+        p{
+            font-size:18px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>✅ Registration Successful</h2>
+
+    <p><strong>Name:</strong> <%= name %></p>
+    <p><strong>Email:</strong> <%= email %></p>
+    <p><strong>Age:</strong> <%= age %></p>
+    <p><strong>Phone:</strong> <%= phone %></p>
+
+</div>
+
+</body>
+</html>
